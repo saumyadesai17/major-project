@@ -1,0 +1,10 @@
+fastapi[all]
+uvicorn[standard]
+python-dotenv
+agno
+openai
+psycopg2[binary]
+sqlalchemy
+pydantic
+pydantic-settings
+python-multipart
